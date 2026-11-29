@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="그때 그 시절 — 집단의 유행어와 언어문화를 기록하는 웹앱의 컨셉, 대상, 사용 맥락.">
+  <title>Documentation · 그때 그 시절</title>
+  <style>
+    :root { color-scheme: dark; --paper:#090909; --ink:#eeeae0; --muted:#aaa398; --gold:#bda77f; --line:#f4e8ca26; font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; font-size:16px; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:36px; }
+    body { margin:0; color:var(--ink); background:var(--paper); -webkit-font-smoothing:antialiased; }
+    body::before { content:""; position:absolute; z-index:-1; inset:0 0 auto; height:900px; background:radial-gradient(ellipse at 64% 36%,#8e74471c,transparent 57%); pointer-events:none; }
+    a { color:inherit; text-decoration:none; }
+    a:focus-visible { outline:2px solid var(--gold); outline-offset:7px; }
+    a:hover { color:#f6e4bd; }
+    ::selection { background:#bda77f55; color:#fff7e5; }
+    .wrap { width:min(1120px,calc(100% - 112px)); margin-inline:auto; }
+    .top { min-height:100px; display:flex; align-items:center; justify-content:space-between; gap:24px; border-bottom:1px solid var(--line); }
+    .brand { font-size:20px; font-weight:600; letter-spacing:-1.1px; white-space:nowrap; }
+    .brand span { color:var(--gold); }
+    .top nav { display:flex; gap:30px; align-items:center; font-size:14px; color:var(--muted); }
+    .top nav [aria-current] { color:var(--ink); }
+    .skip { position:absolute; left:24px; top:-100px; padding:12px; background:var(--paper); z-index:10; }
+    .skip:focus { top:16px; }
+    .hero { min-height:570px; display:grid; grid-template-columns:1fr 280px; align-items:center; gap:40px; padding-block:90px 78px; overflow:clip; }
+    .eyebrow { margin:0 0 28px; color:var(--gold); font-size:13px; letter-spacing:3px; text-transform:uppercase; }
+    h1,h2 { font-family:Batang,"AppleMyungjo",Georgia,serif; font-weight:400; word-break:keep-all; }
+    h1 { margin:0; font-size:clamp(38px,4.7vw,60px); line-height:1.5; letter-spacing:-2.5px; }
+    h1 span { color:#c9bb9d; }
+    .intro { margin:25px 0 0; color:var(--muted); font-size:16px; line-height:1.9; word-break:keep-all; }
+    .light { position:relative; width:260px; height:300px; justify-self:center; isolation:isolate; }
+    .light::before { content:""; position:absolute; inset:8% -25%; background:radial-gradient(ellipse,#d0aa5630,transparent 66%); filter:blur(22px); }
+    .light i { position:absolute; inset:55px 34px 42px; border:1px solid #ead6ac66; border-radius:47% 53% 45% 55% / 39% 43% 57% 61%; background:radial-gradient(ellipse at 40% 35%,#fff4d39c,#d4bd8440 43%,#b8a27312 75%); box-shadow:inset 9px 3px 25px #fff4d524,0 0 60px #e0bb7212; transform:rotate(-18deg); }
+    .light i:nth-child(2) { inset:43px 55px 51px 26px; transform:rotate(18deg); opacity:.55; }
+    .light i:nth-child(3) { inset:70px 49px 35px 55px; transform:rotate(35deg); opacity:.4; }
+    .contents { display:flex; flex-wrap:wrap; gap:12px 36px; padding:23px 0; border-block:1px solid var(--line); color:var(--muted); font-size:14px; }
+    .contents a { min-height:28px; display:inline-flex; align-items:center; gap:12px; }
+    .contents span { color:var(--gold); font-size:12px; }
+    .chapter { display:grid; grid-template-columns:230px minmax(0,1fr); column-gap:55px; padding:86px 0 90px; border-bottom:1px solid var(--line); }
+    .chapter-label { margin:5px 0 0; color:var(--gold); font-size:14px; line-height:1.8; letter-spacing:1.4px; }
+    .chapter-label span { display:block; margin-top:9px; color:var(--muted); font-size:14px; letter-spacing:0; }
+    h2 { margin:0 0 28px; font-size:clamp(25px,2.7vw,34px); line-height:1.65; letter-spacing:-1px; }
+    .copy { margin:0; color:#bcb6ab; font-size:16px; line-height:2.15; word-break:keep-all; overflow-wrap:break-word; }
+    .footer { min-height:150px; display:flex; align-items:center; justify-content:space-between; gap:30px; color:var(--muted); font-size:14px; }
+    .footer p { margin:0; line-height:1.8; }
+    .footer a { padding:10px 0; border-bottom:1px solid #bda77f66; color:#d7c7a7; }
+    @media (max-width:800px) { .wrap { width:calc(100% - 56px); } .hero { grid-template-columns:1fr 170px; gap:16px; min-height:500px; } .light { width:190px; height:250px; } .light i { inset-inline:20px; } .chapter { grid-template-columns:160px minmax(0,1fr); gap:28px; } }
+    @media (max-width:560px) { .wrap { width:calc(100% - 40px); } .top { min-height:82px; gap:12px; } .brand { font-size:18px; } .top nav { gap:16px; font-size:13px; } .hero { position:relative; display:block; min-height:470px; padding-block:82px 62px; } h1 { position:relative; z-index:1; font-size:38px; letter-spacing:-1.9px; } .eyebrow { font-size:12px; margin-bottom:24px; } .intro { max-width:260px; font-size:15px; } .light { position:absolute; width:165px; height:210px; right:-10px; top:50px; opacity:.25; z-index:-1; } .contents { gap:12px 22px; font-size:13px; padding-block:18px; } .contents a { gap:7px; } .chapter { display:block; padding-block:48px 56px; } .chapter-label { margin:0 0 24px; font-size:13px; } .chapter-label span { display:inline; margin-left:12px; font-size:13px; } h2 { font-size:27px; margin-bottom:23px; } .copy { line-height:2; } .footer { min-height:150px; align-items:flex-start; flex-direction:column; justify-content:center; gap:16px; padding-block:30px; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#concept">본문으로 건너뛰기</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="../" target="_top">그때 그 시절<span>.</span></a>
+      <nav aria-label="주요 메뉴"><a href="../" target="_top">과제 모음</a><a href="./" aria-current="page">Documentation</a></nav>
+    </header>
+    <main>
+      <div class="hero">
+        <div><p class="eyebrow">그때 그 시절 · Documentation</p><h1>우리만의 유행에도<br><span>역사가 있다.</span></h1><p class="intro">흘러가는 대화에서, 함께 간직할 문화로.<br>〈그때 그 시절〉의 시작을 기록합니다.</p></div>
+        <div class="light" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <nav class="contents" aria-label="문서 목차"><a href="#concept"><span>01</span> 컨셉</a><a href="#target"><span>02</span> 대상</a><a href="#context"><span>03</span> 맥락</a></nav>
+      <section class="chapter" id="concept" aria-labelledby="concept-title">
+        <p class="chapter-label">01. CONCEPT <span>컨셉</span></p>
+        <div><h2 id="concept-title">우리만의 유행에도 역사가 있다.</h2><p class="copy">〈그때 그 시절〉은 집단 내에서 자연스럽게 발생하고 확산되는 유행어와 언어문화를 기록하는 웹앱이다. 일상적인 대화를 기록함으로써 누가 특정 유행어를 먼저 사용했는지, 어떤 상황에서 시기적절하게 활용했는지, 그 표현이 구성원 사이에서 어떻게 확산되는지를 살펴볼 수 있다. 빠르게 소비되고 사라지는 유행어를 하나의 문화적 기록으로 전환하며, 무심코 지나쳤던 일상의 대화에 새로운 재미와 가치를 부여하고자 한다.</p></div>
+      </section>
+      <section class="chapter" id="target" aria-labelledby="target-title">
+        <p class="chapter-label">02. TARGET <span>대상</span></p>
+        <div><h2 id="target-title">공통의 언어문화를 형성하는<br>친밀한 집단</h2><p class="copy">유행어와 밈에 민감하고 이를 일상적인 의사소통에 적극적으로 활용하는 10~20대를 주요 대상으로 설정한다. 특히 대학 작업실, 동아리, 친구 모임 등 동일한 공간에서 오랜 시간을 함께 보내며 구성원만의 말투와 유행어를 형성하는 집단을 중심으로 한다. 유행어의 선점과 재치 있는 활용을 하나의 놀이로 즐기는 사람들에게 새로운 소통 경험을 제공한다.</p></div>
+      </section>
+      <section class="chapter" id="context" aria-labelledby="context-title">
+        <p class="chapter-label">03. CONTEXT <span>맥락</span></p>
+        <div><h2 id="context-title">반복되는 일상 속에서 만들어지는<br>집단의 언어문화</h2><p class="copy">대학 작업실처럼 여러 사람이 장시간 함께 머무르며 작업과 대화를 병행하는 상황을 주요 사용 맥락으로 설정한다. 구성원들은 별도의 기록 행위에 집중할 필요 없이 웹앱의 녹음 기능을 실행한 채 평소와 같이 생활한다. 이후 기록된 대화를 함께 살펴보며 유행어의 최초 사용자와 재미있었던 발화 순간을 확인한다. 이러한 과정이 자연스러운 대화 소재이자 집단 내 새로운 놀이로 이어지도록 한다.</p></div>
+      </section>
+    </main>
+    <footer class="footer"><p>그때 그 시절.<br>우리의 말이, 우리의 기록이 되는 곳.</p><a href="../finalhw/" target="_top">그때 그 시절 체험하기</a></footer>
+  </div>
+</body>
+</html>
