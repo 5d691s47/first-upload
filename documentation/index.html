@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090909">
-  <meta name="description" content="그때 그 시절 — 집단의 유행어와 언어문화를 기록하는 웹앱의 컨셉, 대상, 사용 맥락.">
+  <meta name="description" content="그때 그 시절 — 집단의 유행어와 언어문화를 기록하는 웹앱의 컨셉, 대상, 사용 맥락과 피드백에 따른 발전 과정.">
   <title>Documentation · 그때 그 시절</title>
   <style>
     :root { color-scheme: dark; --paper:#090909; --ink:#eeeae0; --muted:#aaa398; --gold:#bda77f; --line:#f4e8ca26; font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; font-size:16px; }
@@ -43,6 +43,10 @@
     .chapter-label span { display:block; margin-top:9px; color:var(--muted); font-size:14px; letter-spacing:0; }
     h2 { margin:0 0 28px; font-size:clamp(25px,2.7vw,34px); line-height:1.65; letter-spacing:-1px; }
     .copy { margin:0; color:#bcb6ab; font-size:16px; line-height:2.15; word-break:keep-all; overflow-wrap:break-word; }
+    .feedback-item + .feedback-item { margin-top:38px; padding-top:38px; border-top:1px solid var(--line); }
+    .feedback-item h3 { margin:0 0 16px; font-size:20px; line-height:1.7; font-weight:500; word-break:keep-all; }
+    .note-label { display:block; margin:22px 0 8px; color:var(--gold); font-size:14px; letter-spacing:.3px; }
+    .pending { margin:0 0 16px; color:var(--gold); font-size:14px; }
     .footer { min-height:150px; display:flex; align-items:center; justify-content:space-between; gap:30px; color:var(--muted); font-size:14px; }
     .footer p { margin:0; line-height:1.8; }
     .footer a { padding:10px 0; border-bottom:1px solid #bda77f66; color:#d7c7a7; }
@@ -63,7 +67,7 @@
         <div><p class="eyebrow">그때 그 시절 · Documentation</p><h1>우리만의 유행에도<br><span>역사가 있다.</span></h1><p class="intro">흘러가는 대화에서, 함께 간직할 문화로.<br>〈그때 그 시절〉의 시작을 기록합니다.</p></div>
         <div class="light" aria-hidden="true"><i></i><i></i><i></i></div>
       </div>
-      <nav class="contents" aria-label="문서 목차"><a href="#concept"><span>01</span> 컨셉</a><a href="#target"><span>02</span> 대상</a><a href="#context"><span>03</span> 맥락</a></nav>
+      <nav class="contents" aria-label="문서 목차"><a href="#concept"><span>01</span> 컨셉</a><a href="#target"><span>02</span> 대상</a><a href="#context"><span>03</span> 맥락</a><a href="#development"><span>04</span> 피드백과 발전</a><a href="#screens"><span>05</span> 화면 기록</a><a href="#video"><span>06</span> 실사용 영상</a></nav>
       <section class="chapter" id="concept" aria-labelledby="concept-title">
         <p class="chapter-label">01. CONCEPT <span>컨셉</span></p>
         <div><h2 id="concept-title">우리만의 유행에도 역사가 있다.</h2><p class="copy">〈그때 그 시절〉은 집단 내에서 자연스럽게 발생하고 확산되는 유행어와 언어문화를 기록하는 웹앱이다. 일상적인 대화를 기록함으로써 누가 특정 유행어를 먼저 사용했는지, 어떤 상황에서 시기적절하게 활용했는지, 그 표현이 구성원 사이에서 어떻게 확산되는지를 살펴볼 수 있다. 빠르게 소비되고 사라지는 유행어를 하나의 문화적 기록으로 전환하며, 무심코 지나쳤던 일상의 대화에 새로운 재미와 가치를 부여하고자 한다.</p></div>
@@ -75,6 +79,37 @@
       <section class="chapter" id="context" aria-labelledby="context-title">
         <p class="chapter-label">03. CONTEXT <span>맥락</span></p>
         <div><h2 id="context-title">반복되는 일상 속에서 만들어지는<br>집단의 언어문화</h2><p class="copy">대학 작업실처럼 여러 사람이 장시간 함께 머무르며 작업과 대화를 병행하는 상황을 주요 사용 맥락으로 설정한다. 구성원들은 별도의 기록 행위에 집중할 필요 없이 웹앱의 녹음 기능을 실행한 채 평소와 같이 생활한다. 이후 기록된 대화를 함께 살펴보며 유행어의 최초 사용자와 재미있었던 발화 순간을 확인한다. 이러한 과정이 자연스러운 대화 소재이자 집단 내 새로운 놀이로 이어지도록 한다.</p></div>
+      </section>
+      <section class="chapter" id="development" aria-labelledby="development-title">
+        <p class="chapter-label">04. DEVELOPMENT <span>피드백과 발전</span></p>
+        <div>
+          <h2 id="development-title">함께 나눈 의견에서,<br>다음의 모습으로</h2>
+          <article class="feedback-item" aria-labelledby="ranking-title">
+            <h3 id="ranking-title">유행어를 함께 즐기는 ‘왕’ 지정 시스템</h3>
+            <span class="note-label">받은 피드백 · 제안된 방향</span>
+            <p class="copy">유행어 사용 횟수가 가장 많은 사람을 ‘이달의 MZ왕’, 새로운 유행어를 가장 먼저 사용한 사람을 ‘유행선구자’로 지정하는 시스템이 있으면 좋겠다는 의견을 받았다. 구성원들의 유행어 사용을 하나의 놀이로 확장하고, 각자의 언어적 특징을 재미있게 드러낼 수 있는 방향이다.</p>
+          </article>
+          <article class="feedback-item" aria-labelledby="remix-title">
+            <h3 id="remix-title">다시 듣는 재미를 더하는 AI 사운드 짜깁기</h3>
+            <span class="note-label">받은 피드백 · 제안된 방향</span>
+            <p class="copy">녹음된 소리를 AI가 자동으로 짜깁기해 재미있는 사운드를 만들고, 이를 함께 들어볼 수 있으면 좋겠다는 의견을 받았다. 대화 속 웃음 포인트를 새로운 조합으로 재구성함으로써 기록을 다시 듣는 재미를 더하는 방향이다.</p>
+          </article>
+          <article class="feedback-item" aria-labelledby="speaker-title">
+            <h3 id="speaker-title">자동 음성 구분에서, 직접 발화자 지정으로</h3>
+            <span class="note-label">받은 피드백</span>
+            <p class="copy">작업실 사용자들의 음성을 구분하여 개개인의 기록을 볼 수 있으면 좋겠다는 의견을 받았다.</p>
+            <span class="note-label">피드백에 따라 반영한 수정사항</span>
+            <p class="copy">여러 사람의 음성을 자동으로 구분하는 방식은 구현 과정에서 코드가 지나치게 복잡해질 수 있다고 판단했다. 이에 녹음된 단어를 확인한 뒤 누가 말했는지 사용자가 직접 지정할 수 있도록 수정했다. 자동 구분 대신 직접 지정하는 방식을 통해 발화자와 기록을 연결하도록 했다.</p>
+          </article>
+        </div>
+      </section>
+      <section class="chapter" id="screens" aria-labelledby="screens-title">
+        <p class="chapter-label">05. SCREENS <span>화면 기록</span></p>
+        <div><h2 id="screens-title">화면으로 남기는 사용 흐름</h2><p class="pending">화면 보완 후 추가 예정</p><p class="copy">현재 웹앱 화면을 보완하고 있다. 보완이 마무리되면 스크린 캡처 등 화면 이미지를 통해 주요 기능과 사용 흐름을 기록할 예정이다.</p></div>
+      </section>
+      <section class="chapter" id="video" aria-labelledby="video-title">
+        <p class="chapter-label">06. IN USE <span>실사용 영상</span></p>
+        <div><h2 id="video-title">작업실에서, 실제로 사용하는 순간</h2><p class="pending">촬영 및 편집 후 추가 예정</p><p class="copy">사용 상황이 드러나는 현장 영상과 웹앱의 스크린 녹화를 함께 편집하여 추가할 예정이다. 작업실에서 대화를 기록하고, 녹음된 표현을 확인하며, 누가 말했는지 지정하는 과정을 담아 실제 사용 맥락을 보여주고자 한다.</p></div>
       </section>
     </main>
     <footer class="footer"><p>그때 그 시절.<br>우리의 말이, 우리의 기록이 되는 곳.</p><a href="../finalhw/" target="_top">그때 그 시절 체험하기</a></footer>
