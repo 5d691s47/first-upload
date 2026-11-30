@@ -46,7 +46,8 @@
     .feedback-item + .feedback-item { margin-top:38px; padding-top:38px; border-top:1px solid var(--line); }
     .feedback-item h3 { margin:0 0 16px; font-size:20px; line-height:1.7; font-weight:500; word-break:keep-all; }
     .note-label { display:block; margin:22px 0 8px; color:var(--gold); font-size:14px; letter-spacing:.3px; }
-    .pending { margin:0 0 16px; color:var(--gold); font-size:14px; }
+    .usage-video { display:block; width:100%; height:auto; margin-top:28px; border:1px solid var(--line); border-radius:12px; background:#000; }
+    .video-link { display:inline-block; margin-top:14px; color:var(--gold); font-size:14px; text-decoration:underline; text-underline-offset:4px; }
     .feature-shot { margin:28px 0 0; }
     .feature-shot a { display:block; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:#171717; }
     .feature-shot img { display:block; width:100%; height:auto; }
@@ -177,7 +178,15 @@
       </section>
       <section class="chapter" id="video" aria-labelledby="video-title">
         <p class="chapter-label">06. IN USE <span>실사용 영상</span></p>
-        <div><h2 id="video-title">작업실에서, 실제로 사용하는 순간</h2><p class="pending">촬영 및 편집 후 추가 예정</p><p class="copy">사용 상황이 드러나는 현장 영상과 웹앱의 스크린 녹화를 함께 편집하여 추가할 예정이다. 작업실에서 대화를 기록하고, 녹음된 표현을 확인하며, 누가 말했는지 지정하는 과정을 담아 실제 사용 맥락을 보여주고자 한다.</p></div>
+        <div>
+          <h2 id="video-title">작업실에서, 실제로 사용하는 순간</h2>
+          <p class="copy">〈그때 그 시절〉을 실제로 사용하는 모습을 영상으로 담았다.</p>
+          <video class="usage-video" controls playsinline preload="metadata" aria-label="그때 그 시절 실사용 영상">
+            <source src="videos/in-use.mp4" type="video/mp4">
+            이 브라우저에서는 동영상 재생을 지원하지 않습니다. <a href="videos/in-use.mp4">실사용 영상 열기</a>
+          </video>
+          <a class="video-link" href="videos/in-use.mp4" target="_blank" rel="noopener">영상 새 창에서 보기 ↗</a>
+        </div>
       </section>
     </main>
     <footer class="footer"><p>그때 그 시절.<br>우리의 말이, 우리의 기록이 되는 곳.</p><a href="../finalhw/" target="_top">그때 그 시절 체험하기</a></footer>
